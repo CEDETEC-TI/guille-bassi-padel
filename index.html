@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guille Bassi | Pádel · Formosa</title>
+<meta name="description" content="Guille Bassi | Pádel: un jugador de Formosa con proyección y un equipo que se está armando. Sponsors, representación y colaboradores.">
+<meta name="theme-color" content="#06080c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Guille Bassi | Pádel">
+<meta property="og:description" content="Un jugador de Formosa con proyección y un equipo que se está armando.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23d9f24b'/%3E%3Cpath d='M6 7c8 4 8 14 0 18M26 7c-8 4-8 14 0 18' stroke='%2306080c' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Inicio"><b>G</b><b>B</b></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#proyecto">Proyecto</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="#fullspin">Full Spin</a>
+    <a href="#contenido">Contenido</a>
+    <a href="#sumate">Sumate</a>
+    <a class="ingresar" href="panel.html">Ingresar</a>
+  </nav>
+</header>
+
+<main>
+<section class="escena portada" id="inicio">
+  <div class="fondo" data-foto="portada">
+    <div class="luces"><i></i><i></i></div>
+    <svg class="cancha" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M130 120H270L392 296H8Z"/><path d="M107 153H293M42 248H358M200 153V248"/>
+        <path d="M130 120V70H270V120M8 296V190L130 70M392 296V190L270 70" opacity=".45"/>
+      </g>
+    </svg>
+  </div>
+  <p class="rotulo">Formosa · Argentina</p>
+  <h1><span class="linea"><span>Guille</span></span><span class="linea"><span>Bassi</span></span><span class="linea sub"><span>| <em>Pádel</em></span></span></h1>
+  <p class="frase" id="frase"></p>
+  <a class="boton" href="#sumate">Sumate al proyecto</a>
+  <span class="bajar"></span>
+</section>
+
+<section class="escena" id="proyecto">
+  <p class="rotulo">01 · El proyecto</p>
+  <h2 class="titulo">No es un acuerdo.<br>Es una organización.</h2>
+  <p class="bajada">Estamos armando un equipo alrededor del camino competitivo de Guille: sponsors, representación y gente que acompañe, cada uno con su rol.</p>
+  <div class="grilla" id="busca"></div>
+  <div class="pilares" id="pilares"></div>
+</section>
+
+<section class="escena" id="jugador">
+  <p class="rotulo">02 · El jugador</p>
+  <h2 class="titulo">Guillermo Bassi</h2>
+  <div class="trio" id="fotos-jugador"></div>
+  <dl class="ficha" id="ficha"></dl>
+  <p class="meta">Nuestra meta: competir cada vez más arriba y construir desde Formosa un perfil de pádel serio en redes.</p>
+  <div class="grilla chica" id="ofrecemos"></div>
+</section>
+
+<section class="escena" id="equipo">
+  <p class="rotulo">03 · Quiénes nos acompañan</p>
+  <h2 class="titulo">Un equipo<br>que crece</h2>
+  <div class="grilla equipo" id="lista-equipo"></div>
+</section>
+
+<section class="escena" id="sponsors">
+  <p class="rotulo">04 · Sponsors</p>
+  <h2 class="titulo">Tres formas<br>de sumarse</h2>
+  <p class="bajada">Para empezar recomendamos el nivel Socio, con 3 meses de prueba. Si los números acompañan, se puede pasar a Principal.</p>
+  <div class="grilla paquetes" id="paquetes"></div>
+  <ul class="reglas" id="reglas"></ul>
+  <h3 class="sub-titulo">Cómo lo medimos</h3>
+  <ul class="chips" id="medimos"></ul>
+  <a class="boton" href="#sumate" data-form="sponsor">Quiero ser sponsor</a>
+</section>
+
+<section class="escena" id="fullspin">
+  <p class="rotulo">05 · Full Spin</p>
+  <h2 class="titulo">Embajador oficial<br>en Formosa</h2>
+  <p class="aviso" id="fs-estado"></p>
+  <p class="bajada" id="fs-texto"></p>
+  <ul class="puntos" id="fs-embajador"></ul>
+  <p class="bajada" id="fs-tienda"></p>
+  <ul class="chips" id="fs-marcas"></ul>
+</section>
+
+<section class="escena" id="contenido">
+  <p class="rotulo">06 · Contenido y redes</p>
+  <h2 class="titulo">Lo hacemos<br>nosotros</h2>
+  <div class="grilla redes" id="redes"></div>
+  <div class="capturas" id="capturas"></div>
+  <div class="grilla videos" id="videos"></div>
+</section>
+
+<section class="escena" id="equipamiento">
+  <p class="rotulo">Equipamiento</p>
+  <h2 class="titulo">Lo que usamos<br>en la cancha</h2>
+  <p class="bajada">Marcas que forman parte del mundo del pádel. Imágenes oficiales de cada marca.</p>
+  <div class="galeria" id="galeria"></div>
+</section>
+
+<section class="escena" id="sumate">
+  <p class="rotulo">07 · Sumate</p>
+  <h2 class="titulo">Hablemos</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <form id="formulario" novalidate></form>
+  <p class="estado-form" id="estado-form" role="status"></p>
+  <p class="contacto" id="contacto"></p>
+</section>
+</main>
+
+<footer>
+  <p><b>Guille Bassi | Pádel</b> · Formosa, Argentina</p>
+  <p class="chico">Redes al <span id="fecha-redes"></span>. Un proyecto colectivo, en construcción.</p>
+  <a class="chico" href="panel.html">Ingresar</a>
+</footer>
+
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

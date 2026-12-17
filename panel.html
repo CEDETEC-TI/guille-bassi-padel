@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel · Guille Bassi | Pádel</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+ body{padding:90px 20px 60px;max-width:980px;margin:auto}
+ h1{font-size:clamp(2.2rem,8vw,4rem)}
+ .caja{border:1px solid var(--linea);border-radius:18px;padding:26px;background:rgba(255,255,255,.025);margin-top:26px}
+ .barra-p{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:26px 0 8px}
+ .barra-p button,.sel{font:inherit;font-size:.82rem;font-weight:700;background:none;color:var(--gris);border:1px solid var(--linea);padding:9px 16px;border-radius:99px;cursor:pointer}
+ .barra-p button[aria-pressed=true]{background:var(--pelota);color:#06080c;border-color:var(--pelota)}
+ .barra-p .der{margin-left:auto}
+ .item{border:1px solid var(--linea);border-radius:16px;padding:20px;margin-top:14px}
+ .item.nuevo{border-color:var(--pelota)}
+ .cab{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+ .cab time{color:var(--gris);font-size:.82rem;margin-left:auto}
+ .item dl{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:.95rem}
+ .item dt{color:var(--gris);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;padding-top:3px}
+ .item dd{white-space:pre-wrap;word-break:break-word}
+ .acciones{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+ .acciones button{font:inherit;font-size:.8rem;font-weight:700;background:none;color:var(--luz);border:1px solid var(--linea);padding:7px 14px;border-radius:99px;cursor:pointer}
+ .aviso-prueba{background:rgba(217,242,75,.1);border:1px solid var(--pelota);border-radius:14px;padding:14px 18px;color:var(--pelota);font-size:.9rem;margin-top:20px}
+ .salir{position:fixed;top:14px;right:18px;z-index:60}
+ #vista-login form{margin-top:20px}
+ @media(max-width:560px){.item dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="boton" style="position:fixed;top:12px;left:16px;margin:0;padding:9px 16px;font-size:.75rem;z-index:60" href="index.html">← Volver a la web</a>
+
+<section id="vista-login" hidden>
+  <p class="rotulo" style="margin-top:30px">Privado</p>
+  <h1>Ingresar</h1>
+  <p class="bajada" style="max-width:46ch">Esta parte es solo para el equipo. Acá se ven los formularios que mandó la gente.</p>
+  <form id="login" class="caja" style="max-width:420px">
+    <label>Mail<input name="mail" type="email" required autocomplete="username"></label>
+    <label>Contraseña<input name="clave" type="password" required autocomplete="current-password"></label>
+    <button class="boton" type="submit">Entrar</button>
+    <p class="estado-form" id="msg-login" role="status"></p>
+  </form>
+</section>
+
+<section id="vista-panel" hidden>
+  <button class="boton salir" id="salir" style="margin:0;padding:9px 16px;font-size:.75rem;background:none;color:var(--luz);border:1px solid var(--linea)">Salir</button>
+  <p class="rotulo" style="margin-top:30px">Panel</p>
+  <h1>Formularios</h1>
+  <div class="aviso-prueba" id="aviso-prueba" hidden>Modo prueba: todavía no está conectada la base (Supabase). Acá se ven solo los formularios enviados desde este mismo navegador.</div>
+  <div class="barra-p" id="filtros"></div>
+  <div class="barra-p"><span class="chico" id="cuenta"></span><button class="der" id="csv">Descargar planilla (CSV)</button></div>
+  <div id="lista"></div>
+</section>
+
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="panel.js"></script>
+</body>
+</html>
