@@ -21,8 +21,7 @@
   $("fotos-jugador").innerHTML = D.fotos.jugador.map((s, i) => `<figure class="rev"><img src="${esc(s)}" alt="Guille Bassi jugando al pádel (${i + 1})" loading="lazy"></figure>`).join("");
 
   const card = (h, p) => `<div class="tarjeta rev"><h3>${esc(h)}</h3><p>${t(p)}</p></div>`;
-  $("busca").innerHTML = D.busca.map(([h, p]) => card(h, p)).join("");
-  $("pilares").innerHTML = D.pilares.map(([h, p]) => `<div class="rev"><b>${esc(h)}</b><p>${t(p)}</p></div>`).join("");
+  $("busca").innerHTML = D.busca.map(([h, p]) => `<div class="rev"><b>${esc(h)}</b><p>${esc(p)}</p></div>`).join("");
   $("ficha").innerHTML = D.jugador.map(([k, v]) => `<div class="rev"><dt>${esc(k)}</dt><dd>${t(v)}</dd></div>`).join("");
   $("ofrecemos").innerHTML = D.ofrecemos.map(([h, p]) => card(h, p)).join("");
 

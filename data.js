@@ -31,9 +31,9 @@ window.DATA = {
   ],
 
   busca: [
-    ["Sponsors", "Marcas y comercios que nos acompañen con equipamiento, inscripciones o apoyo, a cambio de visibilidad en torneos y redes, contenido y resultados medidos."],
-    ["Representación", "Alguien que nos ayude a conseguir y negociar acuerdos con marcas."],
-    ["Equipo y colaboradores", "Entrenamiento, preparación física, salud, contenido y otros que quieran sumarse."]
+    ["Sponsors", "Marcas y comercios que nos acompañen."],
+    ["Representación", "Quien nos ayude a negociar con marcas."],
+    ["Equipo", "Profesionales y colaboradores que se sumen."]
   ],
 
   ofrecemos: [
